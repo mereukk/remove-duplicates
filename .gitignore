@@ -1,0 +1,15 @@
+# 빌드 중간 파일
+build/
+*.spec
+
+# 채팅 로그 (개인정보)
+*.txt
+중복chat*
+
+# PyInstaller dist 폴더 (exe는 루트에 복사)
+dist/
+
+# Claude
+.claude/
+CLAUDE.md
+memory/
